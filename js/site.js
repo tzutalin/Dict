@@ -4,7 +4,7 @@
 
   // Replace these when the store listings are live. While the value still
   // contains "{{", the buttons render as a disabled "Coming soon" state.
-  var APP_STORE_URL = "{{APP_STORE_URL}}";
+  var APP_STORE_URL = "https://apps.apple.com/app/id6849902377";
   var PLAY_STORE_URL = "{{PLAY_STORE_URL}}";
 
   var root = document.documentElement;

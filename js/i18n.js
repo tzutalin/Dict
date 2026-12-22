@@ -85,7 +85,7 @@
     "q9": "支持哪些设备？",
     "a9": "字典有适用于 iOS 17 及以上 iPhone 和 iPad 的原生应用，也有适用于 Android 8.0 及以上的原生应用。",
     "q10": "什么时候可以下载？",
-    "a10": "App Store 和 Google Play 的上架页面还没有开放。开放后，本页的下载按钮会立刻变为可点击。",
+    "a10": "字典已在 App Store 上架，支持 iPhone 和 iPad。Google Play 的上架页面还没有开放，开放后本页的按钮会立刻变为可点击。",
     "final.title": "把字典装进手机",
     "final.p": "免费、离线、注重隐私。几秒钟就能查第一个词。",
     "footer.about": "适用于 iPhone 和 Android 的离线中英词典与单词学习 App。",
