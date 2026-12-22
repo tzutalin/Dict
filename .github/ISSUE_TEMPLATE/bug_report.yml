@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in Dict doesn't work or a dictionary entry looks wrong.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Dict 字典. Issues are public, so please don't include personal information.
+        感谢反馈！Issue 是公开的，请勿填写个人信息。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem. For a wrong or missing entry, include the word.
+      placeholder: When I search "happy", the example sentences...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Search tab
+        2. Type ...
+        3. ...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - iPad
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Dict version
+      description: Settings → About → Version
+      placeholder: "1.0 (2)"
+  - type: input
+    id: os-version
+    attributes:
+      label: Device and system version
+      placeholder: "iPhone 16e, iOS 27.2"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag images here. Crop out anything personal.

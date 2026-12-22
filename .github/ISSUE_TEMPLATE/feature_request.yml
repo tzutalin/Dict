@@ -1,0 +1,48 @@
+name: Feature request
+description: Suggest a new feature or an improvement to Dict.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Search the [existing requests](https://github.com/tzutalin/Dict/issues?q=label%3Aenhancement) first, and add a 👍 to one that matches.
+        欢迎提出建议！请先搜索已有的请求，相同的话点 👍 即可。
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like Dict to do?
+      description: Describe the problem or the situation, not only the solution.
+      placeholder: When I study for CET-6, I'd like to...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+      description: Your idea for the feature. Sketches or screenshots are welcome.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Search and entries
+        - Practice
+        - Decks and flashcards
+        - Favorites and history
+        - Settings and languages
+        - Other
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - iPhone
+        - iPad
+        - Android
+  - type: input
+    id: app-version
+    attributes:
+      label: Dict version
+      placeholder: "1.0 (2)"

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help and FAQ
+    url: https://tzutalin.github.io/Dict/support.html
+    about: Answers to common questions about Dict.
+  - name: Privacy policy
+    url: https://tzutalin.github.io/Dict/privacy.html
+    about: How Dict handles your data (it stays on your device).
