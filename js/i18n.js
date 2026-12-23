@@ -81,7 +81,7 @@
     "q7": "字典免费吗？",
     "a7": "是的，字典免费。",
     "q8": "词典数据从哪里来？",
-    "a8": "字典基于开放数据集构建：ECDICT、CC CEDICT、Tatoeba、WordNet 和 OpenCC。完整的署名与许可见<a href=\"licenses.html\">数据来源页</a>。",
+    "a8": "字典基于开放数据集构建：ECDICT、CC CEDICT、Tatoeba、WordNet、OpenCC、Wiktionary 和 CMUdict。完整的署名与许可见<a href=\"licenses.html\">数据来源页</a>。",
     "q9": "支持哪些设备？",
     "a9": "字典有适用于 iOS 17 及以上 iPhone 和 iPad 的原生应用，也有适用于 Android 8.0 及以上的原生应用。",
     "q10": "什么时候可以下载？",
@@ -92,7 +92,7 @@
     "footer.links": "链接",
     "footer.sources": "数据来源",
     "footer.issues": "GitHub 问题反馈",
-    "footer.attr": "词典数据来自 ECDICT、CC CEDICT、Tatoeba、WordNet 和 OpenCC。许可信息见<a class=\"inline\" href=\"licenses.html\">数据来源</a>。",
+    "footer.attr": "词典数据来自 ECDICT、CC CEDICT、Tatoeba、WordNet、OpenCC、Wiktionary 和 CMUdict。许可信息见<a class=\"inline\" href=\"licenses.html\">数据来源</a>。",
     "footer.tm": "Apple、Apple 标志、App Store 和 iPhone 是 Apple Inc. 的商标。Google Play 和 Android 是 Google LLC 的商标。"
   };
 
