@@ -11,7 +11,7 @@
     "nav.support": "支持",
     "nav.privacy": "隐私",
     "hero.title": "中英词典，<br>没有网络也能查",
-    "hero.sub": "字典是一款免费的离线词典和单词学习 App，支持 iPhone 和 Android。中英双向查词，备考练习，所有数据只留在你的手机上。",
+    "hero.sub": "字典是一款免费的离线词典和单词学习 App，支持 iPhone、Mac 和 Android。中英双向查词，备考练习，所有数据只留在你的手机上。",
     "store.apple": "在 App Store 下载",
     "store.play": "在 Google Play 获取",
     "store.soon": "即将上线",
@@ -83,17 +83,19 @@
     "q8": "词典数据从哪里来？",
     "a8": "字典基于开放数据集构建：ECDICT、CC CEDICT、Tatoeba、WordNet、OpenCC、Wiktionary 和 CMUdict。完整的署名与许可见<a href=\"licenses.html\">数据来源页</a>。",
     "q9": "支持哪些设备？",
-    "a9": "字典有适用于 iOS 17 及以上 iPhone 和 iPad 的原生应用，也有适用于 Android 8.0 及以上的原生应用。",
+    "a9": "字典有适用于 iOS 17 及以上 iPhone 和 iPad 的原生应用、适用于 macOS 14 及以上（Apple 芯片和 Intel）的原生 Mac 应用，以及适用于 Android 8.0 及以上的原生应用。",
     "q10": "什么时候可以下载？",
-    "a10": "字典已在 App Store 上架，支持 iPhone 和 iPad。Google Play 的上架页面还没有开放，开放后本页的按钮会立刻变为可点击。",
+    "a10": "字典已在 App Store 上架，支持 iPhone 和 iPad。Mac 版正在 App Store 审核中，上架后会出现在同一个 App Store 页面。Google Play 的上架页面还没有开放，开放后本页的按钮会立刻变为可点击。",
+    "q11": "能把收藏转移到另一台设备吗？",
+    "a11": "可以。在“收藏”中选择“导出到剪贴板”，再通过隔空投送或消息把列表发到另一台设备，在那里选择“导入收藏”并粘贴即可。列表是每行一个词的纯文本，所以 iPhone、Mac 和 Android 之间都能互传。",
     "final.title": "把字典装进手机",
     "final.p": "免费、离线、注重隐私。几秒钟就能查第一个词。",
-    "footer.about": "适用于 iPhone 和 Android 的离线中英词典与单词学习 App。",
+    "footer.about": "适用于 iPhone、Mac 和 Android 的离线中英词典与单词学习 App。",
     "footer.links": "链接",
     "footer.sources": "数据来源",
     "footer.issues": "GitHub 问题反馈",
     "footer.attr": "词典数据来自 ECDICT、CC CEDICT、Tatoeba、WordNet、OpenCC、Wiktionary 和 CMUdict。许可信息见<a class=\"inline\" href=\"licenses.html\">数据来源</a>。",
-    "footer.tm": "Apple、Apple 标志、App Store 和 iPhone 是 Apple Inc. 的商标。Google Play 和 Android 是 Google LLC 的商标。"
+    "footer.tm": "Apple、Apple 标志、App Store、iPhone 和 Mac 是 Apple Inc. 的商标。Google Play 和 Android 是 Google LLC 的商标。"
   };
 
   var META = {
