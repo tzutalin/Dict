@@ -5,6 +5,9 @@
   // Replace these when the store listings are live. While the value still
   // contains "{{", the buttons render as a disabled "Coming soon" state.
   var APP_STORE_URL = "https://apps.apple.com/app/id6849902377";
+  // The Mac app shares the iOS app id; set this to
+  // "https://apps.apple.com/app/id6849902377?platform=mac" once the Mac version is released.
+  var MAC_STORE_URL = "{{MAC_STORE_URL}}";
   var PLAY_STORE_URL = "{{PLAY_STORE_URL}}";
 
   var root = document.documentElement;
@@ -15,7 +18,7 @@
   function isLive(url) { return /^https:\/\//.test(url); }
 
   function initStores() {
-    var urls = { apple: APP_STORE_URL, play: PLAY_STORE_URL };
+    var urls = { apple: APP_STORE_URL, mac: MAC_STORE_URL, play: PLAY_STORE_URL };
     document.querySelectorAll("[data-store]").forEach(function (el) {
       var url = urls[el.getAttribute("data-store")];
       if (!isLive(url)) return;

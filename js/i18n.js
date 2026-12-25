@@ -13,6 +13,7 @@
     "hero.title": "中英词典，<br>没有网络也能查",
     "hero.sub": "字典是一款免费的离线词典和单词学习 App，支持 iPhone、Mac 和 Android。中英双向查词，备考练习，所有数据只留在你的手机上。",
     "store.apple": "在 App Store 下载",
+    "store.mac": "在 Mac App Store 下载",
     "store.play": "在 Google Play 获取",
     "store.soon": "即将上线",
     "proof.offline": "离线可用",
