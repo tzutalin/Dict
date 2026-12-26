@@ -101,11 +101,11 @@
 
   var META = {
     en: {
-      title: "Dict 字典: offline English and Chinese dictionary for iPhone and Android",
+      title: "Dict 字典: offline English and Chinese dictionary for iPhone, Mac and Android",
       desc: "Dict is a free offline English and Chinese dictionary and vocabulary app. Look up words in both directions, practice for exams, and keep everything private on your phone."
     },
     zh: {
-      title: "字典 Dict：iPhone 和 Android 离线中英词典",
+      title: "字典 Dict：iPhone、Mac 和 Android 离线中英词典",
       desc: "字典是一款免费的离线中英词典和单词学习 App。中英双向查词，备考练习，所有数据只留在你的手机上。"
     }
   };
